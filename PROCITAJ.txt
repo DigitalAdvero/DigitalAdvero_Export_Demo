@@ -1,0 +1,40 @@
+﻿DIGITALADVERO EXPORT, PRIKAZ DA-250, VERZIJA 2
+
+ŠTA JE U ZIPU
+export-demo           stranica kao folder: index.html i assets, sve putanje su relativne
+napravi-offline.mjs   skripta koja od foldera napravi jednu datoteku za rad bez interneta
+PROCITAJ.txt          ovo uputstvo
+
+POKRETANJE
+Dvaput kliknite export-demo/index.html. Ne treba server ni instalacija.
+
+POSTAVKE
+Sve je u export-demo/assets/config.js: ime fabrike, podaci za Popuni primjer, izvori upita, adresa za QR.
+Datum primjera je 2027-05-20. Kada prođe, prikaz sam uzima 20. maj prve naredne godine koja staje u ograničenja.
+
+OFFLINE DATOTEKA
+Treba Node.js 18 ili noviji. U ovom folderu pokrenite:
+  node napravi-offline.mjs
+Nastaje DigitalAdvero-Export-Offline-v2.html. Pokrenite skriptu ponovo nakon svake izmjene u folderu export-demo.
+
+QR KOD, tek kada je stranica javna
+1. Otvorite javnu HTTPS adresu na telefonu, preko mobilnih podataka.
+2. U config.js upišite demoUrl, u obliku https://VAŠA-ADRESA/export-demo/?src=katalog
+3. Kada adresu odobrite, stavite demoUrlApproved: true. Isti kod i ista adresa tada stoje na ekranu i na papiru.
+   Gotovi PDF nema QR kod, pa ga stranica više ne nudi. Umjesto njega koristite dugme Ispiši ili sačuvaj PDF.
+4. Ako mijenjate samo offline datoteku, iste dvije postavke su na njenom početku.
+Bez te dvije postavke QR ostaje isključen i na profilu piše da čeka adresu.
+
+PROBNI OTISAK
+1. U prozoru za štampu odaberite A4 i veličinu 100 %. Isključite opciju Fit to page.
+2. Provjerite da je sve na jednoj strani i da ništa nije odsječeno.
+3. Skenirajte kod s dva različita telefona, preko mobilnih podataka i pri običnom svjetlu.
+4. Mora se otvoriti nosač DA-250, a u upitu pod Kanal mora pisati izvor iz adrese.
+5. Uporedite adresu ispod koda s onom koja se otvorila. Tek onda štampajte više primjeraka.
+
+IZVOR UPITA
+?src=mostar2027 je Sajam u Mostaru 2027, a ?src=katalog je Štampani katalog. Nove oznake se dodaju u config.js, dio sources.
+U adresu nikada ne stavljajte podatke kupca.
+
+LICENCE
+Izvori fotografija i licence fontova su u export-demo/assets/IZVORI-I-LICENCE.txt. Taj tekst je i u offline datoteci.
