@@ -1,7 +1,11 @@
 ﻿DIGITALADVERO EXPORT, PRIKAZ DA-250, VERZIJA 2
 
-ŠTA JE U ZIPU
+WEB ADRESA
+https://digitaladvero.github.io/DigitalAdvero_Export_Demo/export-demo/
+
+ŠTA JE OVDJE
 export-demo           stranica kao folder: index.html i assets, sve putanje su relativne
+index.html            kratku adresu preusmjerava na export-demo
 napravi-offline.mjs   skripta koja od foldera napravi jednu datoteku za rad bez interneta
 PROCITAJ.txt          ovo uputstvo
 
